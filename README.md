@@ -52,6 +52,6 @@ As a dedicated developer and the founder of **[BIELCO](https://bielco.in/)**, I 
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=murliprajapati-official&show_icons=true&theme=transparent&hide_border=true&title_color=0e75b6&icon_color=0e75b6&text_color=a6a6a6" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=murliprajapati-official&layout=compact&theme=transparent&hide_border=true&title_color=0e75b6&text_color=a6a6a6" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=murliprajapati-official&show_icons=true&theme=radical&hide_border=true&v=1" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=murliprajapati-official&layout=compact&theme=radical&hide_border=true&v=1" alt="Top Languages" width="48%" />
 </p>
