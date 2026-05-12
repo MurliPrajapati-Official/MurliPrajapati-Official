@@ -1,31 +1,57 @@
-<h3 align="center">A passionate frontend developer from India</h3>
+<h1 align="center">Hi there, I'm Murli Prajapati 👋</h1>
+<h3 align="center">Digital Entrepreneur & Frontend Developer</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=murliprajapati-official&label=Profile%20views&color=0e75b6&style=flat" alt="murliprajapati-official" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=murliprajapati-official" alt="murliprajapati-official" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/https://x.com/murli_explorer" target="blank"><img src="https://img.shields.io/twitter/follow/https://x.com/murli_explorer?logo=twitter&style=for-the-badge" alt="https://x.com/murli_explorer" /></a> </p>
-
-- 🔭 I’m currently working on [BIELCO](https://bielco.in/)
-
-- 🌱 I’m currently learning **Google ads, Full Stack WebDev**
-
-- 👨‍💻 All of my projects are available at [https://murliprajapati.pages.dev/](https://murliprajapati.pages.dev/)
-
-- 📫 How to reach me **murliprajapatiofficial@zohomail.in**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/https://x.com/murli_explorer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="https://x.com/murli_explorer" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/in/murli-prajapatiofficial" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="in/murli-prajapatiofficial" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/murliprajapati.in/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/murliprajapati.in/" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/https://www.youtube.com/@dravynz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://www.youtube.com/@dravynz" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=murliprajapati-official&label=Profile%20Views&color=111111&style=for-the-badge" alt="Profile views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://x.com/murli_explorer" target="_blank">
+    <img src="https://img.shields.io/badge/X-(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X/Twitter" />
+  </a>
+  <a href="https://linkedin.com/in/murli-prajapatiofficial" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/murliprajapati.in" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://youtube.com/@dravynz" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=murliprajapati-official&show_icons=true&locale=en&layout=compact" alt="murliprajapati-official" /></p>
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=murliprajapati-official&theme=dracula&no-bg=true&no-frame=true&margin-w=15" alt="Trophies" />
+  </a>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=murliprajapati-official&show_icons=true&locale=en" alt="murliprajapati-official" /></p>
+---
 
+### 👨‍💻 About Me
+
+As a dedicated developer and the founder of **[BIELCO](https://bielco.in/)**, I specialize in building premium digital assets and scalable web solutions. I focus on clean architecture, minimalist design, and creating tools that drive real business growth.
+
+- 🚀 **Currently Building:** Elevating the digital landscape at [BIELCO](https://bielco.in/)
+- 🌱 **Currently Expanding:** Full-Stack Web Development & Google Ads for strategic marketing
+- 📂 **Portfolio:** View my latest projects at [murliprajapati.pages.dev](https://murliprajapati.pages.dev/)
+- 📫 **Contact:** Let's connect at **murliprajapatiofficial@zohomail.in**
+
+---
+
+### 🛠️ Tech Arsenal
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,mongodb,python,gcp,firebase,git,figma,blender,unity&theme=dark" alt="Tech Stack Icons" />
+  </a>
+</p>
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=murliprajapati-official&show_icons=true&theme=transparent&hide_border=true&title_color=0e75b6&icon_color=0e75b6&text_color=a6a6a6" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=murliprajapati-official&layout=compact&theme=transparent&hide_border=true&title_color=0e75b6&text_color=a6a6a6" alt="Top Languages" width="48%" />
+</p>
