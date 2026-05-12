@@ -1,57 +1,78 @@
-<h1 align="center">Hi there, I'm Murli Prajapati 👋</h1>
-<h3 align="center">Digital Entrepreneur & Frontend Developer</h3>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=murliprajapati-official&label=Profile%20Views&color=111111&style=for-the-badge" alt="Profile views" />
+  <!-- Dynamic Animated Header with Custom Premium Font (Inter) & Orange Accent -->
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=32&duration=3000&pause=1000&color=FF6500&center=true&vCenter=true&width=600&lines=Hi+there,+I'm+Murli+Prajapati;Founder+of+BIELCO;Frontend+Web+Developer;Digital+Entrepreneur" alt="Typing SVG" />
 </p>
 
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=murliprajapati-official&label=PROFILE%20VIEWS&color=FF6500&labelColor=000000&style=for-the-badge" alt="Profile views" />
+</p>
+
+<p align="center">
+  <!-- Minimalist Monochrome Social Badges -->
   <a href="https://x.com/murli_explorer" target="_blank">
-    <img src="https://img.shields.io/badge/X-(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X/Twitter" />
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=111111" alt="X/Twitter" />
   </a>
   <a href="https://linkedin.com/in/murli-prajapatiofficial" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111" alt="LinkedIn" />
   </a>
   <a href="https://instagram.com/murliprajapati.in" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white&labelColor=111111" alt="Instagram" />
   </a>
   <a href="https://youtube.com/@dravynz" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=murliprajapati-official&theme=dracula&no-bg=true&no-frame=true&margin-w=15" alt="Trophies" />
+    <img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=111111" alt="YouTube" />
   </a>
 </p>
 
 ---
 
-### 👨‍💻 About Me
+<br>
+
+<div align="center">
+  
+### ✦ About Me
 
 As a dedicated developer and the founder of **[BIELCO](https://bielco.in/)**, I specialize in building premium digital assets and scalable web solutions. I focus on clean architecture, minimalist design, and creating tools that drive real business growth.
 
-- 🚀 **Currently Building:** Elevating the digital landscape at [BIELCO](https://bielco.in/)
-- 🌱 **Currently Expanding:** Full-Stack Web Development & Google Ads for strategic marketing
-- 📂 **Portfolio:** View my latest projects at [murliprajapati.pages.dev](https://murliprajapati.pages.dev/)
-- 📫 **Contact:** Let's connect at **murliprajapatiofficial@zohomail.in**
+<br>
+
+**🚀 Currently Building:** Elevating the digital landscape at [BIELCO](https://bielco.in/) <br>
+**🌱 Currently Expanding:** Full-Stack Web Development & Google Ads strategy <br>
+**📂 Portfolio:** View my latest projects at [murliprajapati.pages.dev](https://murliprajapati.pages.dev/) <br>
+**📫 Contact:** Let's connect at **murliprajapatiofficial@zohomail.in**
+
+</div>
+
+<br>
 
 ---
 
-### 🛠️ Tech Arsenal
+<br>
 
-<p align="center">
+<div align="center">
+  
+### ✦ Tech Arsenal
+
+<br>
+
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,mongodb,python,gcp,firebase,git,figma,blender,unity&theme=dark" alt="Tech Stack Icons" />
   </a>
-</p>
+</div>
+
+<br>
 
 ---
 
-### 📊 GitHub Analytics
+<br>
 
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=murliprajapati-official&show_icons=true&theme=radical&hide_border=true&v=1" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=murliprajapati-official&layout=compact&theme=radical&hide_border=true&v=1" alt="Top Languages" width="48%" />
-</p>
+<div align="center">
+  
+### ✦ GitHub Analytics
+
+<br>
+
+  <!-- Customized Stats matching your Dark/Orange Brand Theme -->
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=murliprajapati-official&show_icons=true&bg_color=111111&title_color=FF6500&text_color=999999&icon_color=FF6500&border_color=333333&hide_border=false&v=2" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=murliprajapati-official&layout=compact&bg_color=111111&title_color=FF6500&text_color=999999&border_color=333333&hide_border=false&v=2" alt="Top Languages" width="48%" />
+
+</div>
