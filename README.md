@@ -1,13 +1,24 @@
-<p align="center">
-  <!-- Dynamic Animated Header with Custom Premium Font (Inter) & Orange Accent -->
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=32&duration=3000&pause=1000&color=FF6500&center=true&vCenter=true&width=600&lines=Hi+there,+I'm+Murli+Prajapati;Founder+of+BIELCO;Frontend+Web+Developer;Digital+Entrepreneur" alt="Typing SVG" />
-</p>
+<!-- Looping Animated Header Wave -->
+<img src="https://capsule-render.vercel.app/api?type=wave&color=FF6500&height=120&section=header&animation=twinkling" width="100%" />
 
-<p align="center">
+<div align="center">
+
+  <!-- Looping Dynamic Typing Text -->
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=30&duration=3000&pause=1000&color=FF6500&center=true&vCenter=true&width=600&lines=Hi+there,+I'm+Murli+Prajapati;Founder+of+BIELCO;Frontend+Web+Developer;Digital+Entrepreneur" alt="Typing SVG" />
+  
+  <br>
+
+  <!-- GitHub Trophies (Fixed Visibility & Themed) -->
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=murliprajapati-official&theme=dracula&no-bg=true&no-frame=true&margin-w=15&v=1" alt="Trophies" />
+  </a>
+
+  <br><br>
+
   <img src="https://komarev.com/ghpvc/?username=murliprajapati-official&label=PROFILE%20VIEWS&color=FF6500&labelColor=000000&style=for-the-badge" alt="Profile views" />
-</p>
 
-<p align="center">
+  <br><br>
+
   <!-- Minimalist Monochrome Social Badges -->
   <a href="https://x.com/murli_explorer" target="_blank">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=111111" alt="X/Twitter" />
@@ -21,7 +32,8 @@
   <a href="https://youtube.com/@dravynz" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=111111" alt="YouTube" />
   </a>
-</p>
+
+</div>
 
 ---
 
@@ -72,7 +84,12 @@ As a dedicated developer and the founder of **[BIELCO](https://bielco.in/)**, I 
 <br>
 
   <!-- Customized Stats matching your Dark/Orange Brand Theme -->
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=murliprajapati-official&show_icons=true&bg_color=111111&title_color=FF6500&text_color=999999&icon_color=FF6500&border_color=333333&hide_border=false&v=2" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=murliprajapati-official&layout=compact&bg_color=111111&title_color=FF6500&text_color=999999&border_color=333333&hide_border=false&v=2" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=murliprajapati-official&show_icons=true&bg_color=111111&title_color=FF6500&text_color=999999&icon_color=FF6500&border_color=333333&hide_border=false&v=3" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=murliprajapati-official&layout=compact&bg_color=111111&title_color=FF6500&text_color=999999&border_color=333333&hide_border=false&v=3" alt="Top Languages" width="48%" />
 
 </div>
+
+<br>
+
+<!-- Looping Animated Footer Wave -->
+<img src="https://capsule-render.vercel.app/api?type=wave&color=FF6500&height=120&section=footer&animation=twinkling" width="100%" />
