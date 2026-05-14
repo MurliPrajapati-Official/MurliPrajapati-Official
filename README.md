@@ -1,27 +1,76 @@
-<!-- Looping Animated Header Wave -->
-<img src="https://capsule-render.vercel.app/api?type=wave&color=FF6500&height=120&section=header&animation=twinkling" width="100%" />
+<!-- Looping Ultra-Smooth Header Wave -->
+<img src="https://capsule-render.vercel.app/api?type=wave&color=FF6500&height=140&section=header&animation=twinkling&speed=2&text=Welcome&fontSize=40&fontColor=ffffff" width="100%" />
 
 <div align="center">
 
-  <!-- Looping Dynamic Typing Text -->
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=30&duration=3000&pause=1000&color=FF6500&center=true&vCenter=true&width=600&lines=Hi+there,+I'm+Murli+Prajapati;Founder+of+BIELCO;Frontend+Web+Developer;Digital+Entrepreneur" alt="Typing SVG" />
-  
-  <br>
+  <!-- Premium Typing SVG -->
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=32&duration=3200&pause=1200&color=FF6500&center=true&vCenter=true&width=700&lines=Hi+there,+I'm+Murli+Prajapati;Founder+of+BIELCO;Frontend+Web+Developer;Digital+Entrepreneur;Crafting+Premium+Digital+Experiences" alt="Typing SVG" />
 
-  <!-- GitHub Trophies (Fixed Visibility & Themed) -->
+  <br><br>
+
+  <!-- GitHub Trophies -->
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=murliprajapati-official&theme=dracula&no-bg=true&no-frame=true&margin-w=15&v=1" alt="Trophies" />
+    <img src="https://github-profile-trophy.vercel.app/?username=murliprajapati-official&theme=dracula&no-bg=true&no-frame=true&margin-w=15&row=1&column=6&v=1" alt="Trophies" />
   </a>
 
   <br><br>
 
-  <img src="https://komarev.com/ghpvc/?username=murliprajapati-official&label=PROFILE%20VIEWS&color=FF6500&labelColor=000000&style=for-the-badge" alt="Profile views" />
+  <!-- Animated Profile Views -->
+  <img src="https://komarev.com/ghpvc/?username=murliprajapati-official&label=PROFILE%20VIEWS&color=FF6500&labelColor=111111&style=for-the-badge&logo=star&logoColor=white" alt="Profile views" />
 
-  <br><br>
+</div>
 
-  <!-- Minimalist Monochrome Social Badges -->
+---
+
+<div align="center">
+
+### ✦ About Me
+
+As the founder of **[BIELCO](https://bielco.in/)**, I build premium digital assets and high-performance web solutions with clean architecture and minimalist design.
+
+**🚀 Currently Building:** Elevating brands at [BIELCO](https://bielco.in/)  
+**🌱 Learning:** Advanced Full-Stack & Google Ads Mastery  
+**📂 Portfolio:** [murliprajapati.pages.dev](https://murliprajapati.pages.dev/)  
+**📫 Reach me:** murliprajapatiofficial@zohomail.in
+
+</div>
+
+<br>
+
+---
+
+<div align="center">
+
+### ✦ Tech Arsenal
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,mongodb,python,gcp,firebase,git,figma,blender,unity&perline=8&theme=dark" alt="Tech Stack" />
+
+</div>
+
+<br>
+
+---
+
+<div align="center">
+
+### ✦ GitHub Analytics
+
+<img src="https://github-readme-stats-fast.vercel.app/api?username=murliprajapati-official&show_icons=true&bg_color=111111&title_color=FF6500&text_color=999999&icon_color=FF6500&border_color=333333&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" width="48%" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=murliprajapati-official&layout=compact&bg_color=111111&title_color=FF6500&text_color=999999&border_color=333333&hide_border=true" alt="Top Languages" width="48%" />
+
+<!-- Contribution Snake -->
+<img src="https://github-readme-stats-fast.vercel.app/api?username=murliprajapati-official&show_icons=false&hide_border=true&bg_color=111111&title_color=FF6500&text_color=999999&include_all_commits=true&custom_title=Contribution%20Snake" alt="Snake" style="margin-top: 20px;" />
+
+</div>
+
+<br>
+
+---
+
+<!-- Social Badges with subtle hover effect via shields -->
+<div align="center">
   <a href="https://x.com/murli_explorer" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=111111" alt="X/Twitter" />
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=111111" alt="X" />
   </a>
   <a href="https://linkedin.com/in/murli-prajapatiofficial" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111" alt="LinkedIn" />
@@ -32,64 +81,7 @@
   <a href="https://youtube.com/@dravynz" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=111111" alt="YouTube" />
   </a>
-
 </div>
 
----
-
-<br>
-
-<div align="center">
-  
-### ✦ About Me
-
-As a dedicated developer and the founder of **[BIELCO](https://bielco.in/)**, I specialize in building premium digital assets and scalable web solutions. I focus on clean architecture, minimalist design, and creating tools that drive real business growth.
-
-<br>
-
-**🚀 Currently Building:** Elevating the digital landscape at [BIELCO](https://bielco.in/) <br>
-**🌱 Currently Expanding:** Full-Stack Web Development & Google Ads strategy <br>
-**📂 Portfolio:** View my latest projects at [murliprajapati.pages.dev](https://murliprajapati.pages.dev/) <br>
-**📫 Contact:** Let's connect at **murliprajapatiofficial@zohomail.in**
-
-</div>
-
-<br>
-
----
-
-<br>
-
-<div align="center">
-  
-### ✦ Tech Arsenal
-
-<br>
-
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,mongodb,python,gcp,firebase,git,figma,blender,unity&theme=dark" alt="Tech Stack Icons" />
-  </a>
-</div>
-
-<br>
-
----
-
-<br>
-
-<div align="center">
-  
-### ✦ GitHub Analytics
-
-<br>
-
-  <!-- Customized Stats matching your Dark/Orange Brand Theme -->
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=murliprajapati-official&show_icons=true&bg_color=111111&title_color=FF6500&text_color=999999&icon_color=FF6500&border_color=333333&hide_border=false&v=3" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=murliprajapati-official&layout=compact&bg_color=111111&title_color=FF6500&text_color=999999&border_color=333333&hide_border=false&v=3" alt="Top Languages" width="48%" />
-
-</div>
-
-<br>
-
-<!-- Looping Animated Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=wave&color=FF6500&height=120&section=footer&animation=twinkling" width="100%" />
+<!-- Smooth Footer Wave -->
+<img src="https://capsule-render.vercel.app/api?type=wave&color=FF6500&height=140&section=footer&animation=twinkling&speed=2" width="100%" />
