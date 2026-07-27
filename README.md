@@ -2,14 +2,13 @@
 <!--        HEADER             -->
 <!-- ========================= -->
 
-<div align="center">
+<div align="auto">
 
 <pre style="
 background:#050505;
 color:#00E5FF;
 padding:24px;
 border:1px solid #1e293b;
-border-radius:8px;
 font-family:'JetBrains Mono', monospace;
 font-size:14px;
 line-height:1.3;
