@@ -1,78 +1,126 @@
-<!-- Looping Ultra-Smooth Header Wave -->
-<img src="https://capsule-render.vercel.app/api?type=wave&color=FF6500&height=140&section=header&animation=twinkling&speed=2&text=Welcome&fontSize=40&fontColor=ffffff" width="100%" />
+<!-- ========================= -->
+<!--        HEADER             -->
+<!-- ========================= -->
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:000000,100:00ff88&text=MURLI%20PRAJAPATI&fontColor=ffffff&fontSize=40&animation=fadeIn" width="100%" />
+</p>
+
+<h2 align="center">
+Founder • Frontend Developer • UI Designer • Digital Entrepreneur
+</h2>
+
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=00FF88&center=true&vCenter=true&width=900&lines=Building+premium+digital+experiences.;Founder+of+BIELCO.;Frontend+Developer.;UI%2FUX+Designer.;Always+learning+something+new."/>
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=murliprajapati-official&style=for-the-badge&label=PROFILE+VIEWS&color=00ff88"/>
+</p>
+
+---
+
+# About Me
+
+```text
+Name        : Murli Prajapati
+
+Role        : Founder of BIELCO
+
+Focus       : Premium Websites
+              SaaS Products
+              UI/UX Design
+              Business Systems
+
+Learning    : Full Stack Development
+              AI Systems
+              Google Ads
+
+Portfolio   : https://murliprajapati.pages.dev
+
+Website     : https://bielco.in
+
+Email       : murliprajapatiofficial@zohomail.in
+```
+
+---
+
+# Tech Stack
 
 <div align="center">
 
-  <!-- Premium Typing SVG -->
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=32&duration=3200&pause=1200&color=FF6500&center=true&vCenter=true&width=700&lines=Hi+there,+I'm+Murli+Prajapati;Founder+of+BIELCO;Frontend+Web+Developer;Digital+Entrepreneur;Crafting+Premium+Digital+Experiences" alt="Typing SVG" />
-
-  <!-- Animated Profile Views -->
-  <img src="https://komarev.com/ghpvc/?username=murliprajapati-official&label=PROFILE%20VIEWS&color=FF6500&labelColor=111111&style=for-the-badge&logo=star&logoColor=white" alt="Profile views" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,express,mongodb,firebase,python,git,github,figma,blender,vscode&theme=dark"/>
 
 </div>
 
 ---
 
-<div align="center">
+# GitHub Statistics
 
-### ✦ About Me
+<p align="center">
 
-As the founder of **[BIELCO](https://bielco.in/)**, I build premium digital assets and high-performance web solutions with clean architecture and minimalist design.
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=murliprajapati-official&show_icons=true&theme=github_dark&hide_border=true&count_private=true"/>
 
-**🚀 Currently Building:** Elevating brands at [BIELCO](https://bielco.in/)  
-**🌱 Learning:** Advanced Full-Stack & Google Ads Mastery  
-**📂 Portfolio:** [murliprajapati.pages.dev](https://murliprajapati.pages.dev/)  
-**📫 Reach me:** murliprajapatiofficial@zohomail.in
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=murliprajapati-official&theme=github-dark&hide_border=true"/>
 
-</div>
+</p>
 
-<br>
+<p align="center">
 
----
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=murliprajapati-official&layout=compact&theme=github_dark&hide_border=true"/>
 
-<div align="center">
-
-### ✦ Tech Arsenal
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,mongodb,python,gcp,firebase,git,figma,blender,unity&perline=8&theme=dark" alt="Tech Stack" />
-
-</div>
-
-<br>
+</p>
 
 ---
 
-<div align="center">
+# Contribution Activity
 
-### ✦ GitHub Analytics
+<p align="center">
 
-<img src="https://github-readme-stats-fast.vercel.app/api?username=murliprajapati-official&show_icons=true&bg_color=111111&title_color=FF6500&text_color=999999&icon_color=FF6500&border_color=333333&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" width="48%" />
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=murliprajapati-official&layout=compact&bg_color=111111&title_color=FF6500&text_color=999999&border_color=333333&hide_border=true" alt="Top Languages" width="48%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=murliprajapati-official&theme=github-dark&hide_border=true"/>
 
-<!-- Contribution Snake -->
-<img src="https://github-readme-stats-fast.vercel.app/api?username=murliprajapati-official&show_icons=false&hide_border=true&bg_color=111111&title_color=FF6500&text_color=999999&include_all_commits=true&custom_title=Contribution%20Snake" alt="Snake" style="margin-top: 20px;" />
-
-</div>
-
-<br>
+</p>
 
 ---
 
-<!-- Social Badges with subtle hover effect via shields -->
-<div align="center">
-  <a href="https://x.com/murli_explorer" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=111111" alt="X" />
-  </a>
-  <a href="https://linkedin.com/in/murli-prajapatiofficial" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/murliprajapati.in" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white&labelColor=111111" alt="Instagram" />
-  </a>
-  <a href="https://youtube.com/@dravynz" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=111111" alt="YouTube" />
-  </a>
-</div>
+# Connect
 
-<!-- Smooth Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=wave&color=FF6500&height=140&section=footer&animation=twinkling&speed=2" width="100%" />
+<p align="center">
+
+<a href="https://bielco.in">
+<img src="https://img.shields.io/badge/BIELCO-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="https://murliprajapati.pages.dev">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefoxbrowser&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/murli-prajapatiofficial">
+<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://x.com/murli_explorer">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x"/>
+</a>
+
+<a href="https://instagram.com/murliprajapati.in">
+<img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram"/>
+</a>
+
+<a href="https://youtube.com/@dravynz">
+<img src="https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube"/>
+</a>
+
+</p>
+
+---
+
+<p align="center">
+
+> Building products that prioritize performance, thoughtful design, and real-world usability.
+
+</p>
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:000000,100:00ff88&section=footer"/>
+</p>
