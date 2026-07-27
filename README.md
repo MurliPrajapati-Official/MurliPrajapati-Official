@@ -6,15 +6,6 @@
   <!-- Premium Typing SVG -->
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=32&duration=3200&pause=1200&color=FF6500&center=true&vCenter=true&width=700&lines=Hi+there,+I'm+Murli+Prajapati;Founder+of+BIELCO;Frontend+Web+Developer;Digital+Entrepreneur;Crafting+Premium+Digital+Experiences" alt="Typing SVG" />
 
-  <br><br>
-
-  <!-- GitHub Trophies -->
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=murliprajapati-official&theme=dracula&no-bg=true&no-frame=true&margin-w=15&row=1&column=6&v=1" alt="Trophies" />
-  </a>
-
-  <br><br>
-
   <!-- Animated Profile Views -->
   <img src="https://komarev.com/ghpvc/?username=murliprajapati-official&label=PROFILE%20VIEWS&color=FF6500&labelColor=111111&style=for-the-badge&logo=star&logoColor=white" alt="Profile views" />
 
