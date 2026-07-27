@@ -2,8 +2,40 @@
 <!--        HEADER             -->
 <!-- ========================= -->
 
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:000000,100:00ff88&text=MURLI%20PRAJAPATI&fontColor=ffffff&fontSize=40&animation=fadeIn" width="100%" />
+<div align="center">
+
+<pre style="
+background:#050505;
+color:#00E5FF;
+padding:24px;
+border:1px solid #1e293b;
+border-radius:8px;
+font-family:'JetBrains Mono', monospace;
+font-size:14px;
+line-height:1.3;
+display:inline-block;
+text-align:left;
+overflow-x:auto;
+">
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│  + X:001      DIGITAL BLUEPRINT                         REV: 2.6             │
+│                                                                              │
+│              ╭────────────────────────────────────────────╮                  │
+│              │                                            │                  │
+│              │        DIGITAL SYSTEMS ARCHITECT           │                  │
+│              │                                            │                  │
+│              ╰────────────────────────────────────────────╯                  │
+│                                                                              │
+│     UI ENGINEERING      FRONTEND      SAAS      BRAND SYSTEMS                │
+│                                                                              │
+│──────────────────────────────────────────────────────────────────────────────│
+│  ○ Layer 01      ○ Layer 02      ○ Layer 03      ○ Layer 04                  │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+</pre>
+
+</div>
 </p>
 
 <h2 align="center">
