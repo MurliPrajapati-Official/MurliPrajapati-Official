@@ -2,7 +2,7 @@
 <!--        HEADER             -->
 <!-- ========================= -->
 
-<div align="auto">
+<div align="center">
 
 <pre style="
 background:#050505;
